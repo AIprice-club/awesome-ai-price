@@ -44,6 +44,7 @@ A curated list of AI subscription and API price comparison resources for ChatGPT
 - [AI价网 大模型 API 官方价格对比](https://aiprice.club/llm-gateway/official-api-price)：GPT、Claude、Gemini、DeepSeek 等官方 API 输入、输出、缓存价格和上下文长度。
 - [AI价网 API 中转站价格榜](https://aiprice.club/llm-gateway)：4,000 多个中转站的模型价格与倍率。
 - [OpenRouter](https://openrouter.ai/models)：海外模型聚合 API，公开各模型价格。
+- [MixAI 模型价格](https://imixai.xyz/pricing)：按模型和分组查阅 API 报价与可用接口，区分按 token 和按次计费。
 - [New API](https://github.com/QuantumNous/new-api)：多数中转站使用的开源系统。
 
 ## 指南
