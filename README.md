@@ -22,6 +22,7 @@ A curated list of AI subscription and API price comparison resources for ChatGPT
 - [卡网大全 CardNav](https://cardnav.xyz/)：968 家商家、约 4.4 万件商品，另收录 489 个中转站和模型排行榜。
 - [OpenPrice](https://openprice.cc/)：已收录 401 个渠道商的 AI 订阅比价。
 - [BiWu.Ai](https://biwu.ai/)：280+ 卡网实时比价，支持中转 API 检测。
+-    [数卡星球](https://shukaplanet.com/)：AI 订阅比价与教程，汇总 ChatGPT Plus、Claude、Gemini、Grok、Cursor 等代充/成品号报价、官方地区价与 API 中转价格，并提供订阅避坑指南。
 - [PriceAI](https://priceai.cc/)：卡网订阅与中转 API 比价。
 - [PriceAI.io](https://priceai.io/)：约 2.1 万条报价、597 个活跃来源。
 - [AI Price Memory](https://ai.pricememo.cn/)：约 1.1 万条报价，公开数据方法。
